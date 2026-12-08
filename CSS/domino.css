@@ -1,0 +1,37 @@
+.ficha1 {
+    position: relative;
+    width: 60px;
+    height: 140px;
+    border: 2px solid rgb(0, 0, 0);
+    background-color: aliceblue;
+    padding: 10px;
+    margin: 10px;
+}
+
+.ficha2 {
+    position: relative;
+    top: 10px;
+    left: 0px;
+    width: 60px;
+    height: 140px;
+    border: 2px solid rgb(0, 0, 0);
+    background-color: aliceblue;
+    padding: 10px;
+}
+
+.linea {
+    position: absolute;
+    top: 70px;
+    left: 0px;
+    width: 60px;
+    height: 2px;
+    background-color: rgb(0, 0, 0);
+}
+
+.punto {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background-color: black;
+    border-radius: 50%;
+}

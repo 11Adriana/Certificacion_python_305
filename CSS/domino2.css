@@ -1,0 +1,66 @@
+/* Contenedor padre (la mesa) */
+.tablero {
+    position: relative;
+    width: 650px;
+    height: 600px;
+    margin: 20px;
+}
+
+/* Estilo general de todas las fichas */
+.ficha {
+    position: absolute;
+    background-color: #faf7f0;
+    border: 2px solid #888;
+    border-radius: 8px;
+}
+
+/* Tamaños según si está parada o acostada */
+.vertical {
+    width: 66px;
+    height: 132px;
+}
+
+.horizontal {
+    width: 132px;
+    height: 66px;
+}
+
+/* Líneas que dividen cada ficha a la mitad */
+.linea-h {
+    position: absolute;
+    top: 65px;
+    left: 4px;
+    width: 58px;
+    height: 2px;
+    background-color: #888;
+}
+
+.linea-v {
+    position: absolute;
+    top: 4px;
+    left: 65px;
+    width: 2px;
+    height: 58px;
+    background-color: #888;
+}
+
+/* Círculos para los puntos (usando border-radius: 50% como en tu óvalo) */
+.punto {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background-color: #1e293b;
+    border-radius: 50%;
+}
+
+/* Posición de cada ficha dentro del tablero */
+.f1  { top: 20px;  left: 440px; }
+.f2  { top: 162px; left: 440px; }
+.f3  { top: 228px; left: 298px; }
+.f4  { top: 304px; left: 298px; }
+.f5  { top: 370px; left: 374px; }
+.f6  { top: 446px; left: 440px; }
+.f7  { top: 512px; left: 298px; }
+.f8  { top: 512px; left: 156px; }
+.f9  { top: 370px; left: 156px; }
+.f10 { top: 370px; left: 14px;  }

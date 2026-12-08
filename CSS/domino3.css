@@ -1,0 +1,56 @@
+.tablero {
+    position: relative;
+    width: 400px;
+    height: 300px;
+    padding: 20px;
+}
+
+.tarjeta1 {
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    width: 60px;
+    height: 126px;
+    padding: 3px;
+    background-color: beige;
+    border: 2px solid gray;
+    border-radius: 8px;
+}
+
+.tarjeta2 {
+    position: absolute;
+    top: 65px;
+    left: 105px;
+    width: 126px;
+    height: 60px;
+    padding: 3px;
+    background-color: beige;
+    border: 2px solid gray;
+    border-radius: 8px;
+}
+
+.linea-h {
+    position: absolute;
+    top: 65px;
+    left: 4px;
+    width: 58px;
+    height: 2px;
+    background-color: gray;
+}
+
+.linea-v {
+    position: absolute;
+    top: 4px;
+    left: 65px;
+    width: 2px;
+    height: 58px;
+    background-color: gray;
+}
+
+.punto {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background-color: black;
+    border-radius: 50%;
+}

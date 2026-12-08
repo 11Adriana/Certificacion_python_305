@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Posición absoluta</title>
+    <style>
+        /* Contenedor padre con borde azul */
+        .padre {
+            position: relative; 
+            width: 600px;       
+            height: 350px;      
+            border: 2px solid blue; 
+            background-color: #fff;
+        }
+
+        
+        .hijo {
+            position: absolute;
+            top: 40px;
+            left: 50px;
+            width: 220px;
+            height: 70px;
+            border: 2px dashed orange;
+            border-radius: 50%;
+            background-color: rgb(255 165 0 / 35%);
+            display: grid;
+            place-items: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="padre">
+        <div class="hijo">Soy el hijo</div>
+    </div>
+</body>
+</html>

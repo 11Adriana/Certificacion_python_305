@@ -1,0 +1,25 @@
+
+body {
+    background-color: #e0f7fa;
+    
+    margin: 20px;
+}
+
+
+#titulo {
+    color: #006064;
+    
+    font-size: 36px;
+}
+
+
+.aviso {
+    background-color: #ffffff;
+    
+    
+    font-size: 18px;
+    color: #333333;
+    
+}
+
+ 

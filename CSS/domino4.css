@@ -1,0 +1,17 @@
+.tablero {
+    position: relative;
+    width: 500px;
+    height: 600px;
+    padding: 50px;
+}
+.tarjeta1 {
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    width: 60px;
+    height: 126px;
+    padding: 3px;
+    background-color: beige;
+    border: 2px solid gray;
+    border-radius: 8px;
+}

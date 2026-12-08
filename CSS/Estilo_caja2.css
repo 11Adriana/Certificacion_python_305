@@ -1,0 +1,13 @@
+.tarjeta {
+    width: 160px; /*Este es el ancho*/
+    padding: 12px; 
+    border: 2px solid steelblue;
+    margin-bottom: 12px;
+    background-color: aliceblue;
+}
+
+.destacada {
+    position: relative; /*es para que sea en modo de listas*/
+    top: 8px;
+    left: 50px;
+}

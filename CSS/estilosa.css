@@ -1,0 +1,105 @@
+/* División padre con posición relativa */
+.tablero {
+    position: relative;
+    width: 400px;
+    height: 400px;
+    border: 2px solid black;
+}
+
+/* Estilo base para cada una de las 64 casillas */
+.casilla {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+}
+
+/* Colores */
+.negra {
+    background-color: black;
+}
+
+.blanca {
+    background-color: white;
+}
+
+/* Coordenadas una por una (top y left de 50 en 50) */
+
+/* Fila 1 */
+#c1 { top: 0px; left: 0px; }
+#c2 { top: 0px; left: 50px; }
+#c3 { top: 0px; left: 100px; }
+#c4 { top: 0px; left: 150px; }
+#c5 { top: 0px; left: 200px; }
+#c6 { top: 0px; left: 250px; }
+#c7 { top: 0px; left: 300px; }
+#c8 { top: 0px; left: 350px; }
+
+/* Fila 2 */
+#c9  { top: 50px; left: 0px; }
+#c10 { top: 50px; left: 50px; }
+#c11 { top: 50px; left: 100px; }
+#c12 { top: 50px; left: 150px; }
+#c13 { top: 50px; left: 200px; }
+#c14 { top: 50px; left: 250px; }
+#c15 { top: 50px; left: 300px; }
+#c16 { top: 50px; left: 350px; }
+
+/* Fila 3 */
+#c17 { top: 100px; left: 0px; }
+#c18 { top: 100px; left: 50px; }
+#c19 { top: 100px; left: 100px; }
+#c20 { top: 100px; left: 150px; }
+#c21 { top: 100px; left: 200px; }
+#c22 { top: 100px; left: 250px; }
+#c23 { top: 100px; left: 300px; }
+#c24 { top: 100px; left: 350px; }
+
+/* Fila 4 */
+#c25 { top: 150px; left: 0px; }
+#c26 { top: 150px; left: 50px; }
+#c27 { top: 150px; left: 100px; }
+#c28 { top: 150px; left: 150px; }
+#c29 { top: 150px; left: 200px; }
+#c30 { top: 150px; left: 250px; }
+#c31 { top: 150px; left: 300px; }
+#c32 { top: 150px; left: 350px; }
+
+/* Fila 5 */
+#c33 { top: 200px; left: 0px; }
+#c34 { top: 200px; left: 50px; }
+#c35 { top: 200px; left: 100px; }
+#c36 { top: 200px; left: 150px; }
+#c37 { top: 200px; left: 200px; }
+#c38 { top: 200px; left: 250px; }
+#c39 { top: 200px; left: 300px; }
+#c40 { top: 200px; left: 350px; }
+
+/* Fila 6 */
+#c41 { top: 250px; left: 0px; }
+#c42 { top: 250px; left: 50px; }
+#c43 { top: 250px; left: 100px; }
+#c44 { top: 250px; left: 150px; }
+#c45 { top: 250px; left: 200px; }
+#c46 { top: 250px; left: 250px; }
+#c47 { top: 250px; left: 300px; }
+#c48 { top: 250px; left: 350px; }
+
+/* Fila 7 */
+#c49 { top: 300px; left: 0px; }
+#c50 { top: 300px; left: 50px; }
+#c51 { top: 300px; left: 100px; }
+#c52 { top: 300px; left: 150px; }
+#c53 { top: 300px; left: 200px; }
+#c54 { top: 300px; left: 250px; }
+#c55 { top: 300px; left: 300px; }
+#c56 { top: 300px; left: 350px; }
+
+/* Fila 8 */
+#c57 { top: 350px; left: 0px; }
+#c58 { top: 350px; left: 50px; }
+#c59 { top: 350px; left: 100px; }
+#c60 { top: 350px; left: 150px; }
+#c61 { top: 350px; left: 200px; }
+#c62 { top: 350px; left: 250px; }
+#c63 { top: 350px; left: 300px; }
+#c64 { top: 350px; left: 350px; }

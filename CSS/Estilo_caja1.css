@@ -1,0 +1,24 @@
+.padre {
+    /* Color hexadecimal para el borde del contenedor padre (un azul elegante) */
+    position: absolute;
+    top: 20px;
+    left:20px;
+    border: 3px solid #4a90e2;
+    padding: 20px;
+    width: 400px;
+    height: 400px;
+    /* Opcional: si quieres ponerle un color de fondo hexadecimal también */
+    background-color: #f0f4f8;
+}
+
+.hijo {
+    /* Color hexadecimal para el borde punteado del hijo (un tono anaranjado/dorado) */
+    position: relative;
+
+    border: 2px dashed #f5a623;
+    width: 200px;
+    height: 100px;
+    padding: 20px;
+    /* Opcional: color de fondo para el hijo */
+    background-color: #fff9e6;
+}
